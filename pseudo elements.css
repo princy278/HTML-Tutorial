@@ -1,0 +1,23 @@
+h1::first-letter{
+    color: brown;
+    font-style: italic;
+    font-size: 70px;
+
+}
+p::first-line{
+    color: aqua;
+}
+p::selection{
+    color: black;
+    background-color: deeppink;
+    
+}
+li::marker{
+    color: crimson;
+}
+li::before{
+    content:"✔️";
+}
+li::after{
+    content:"❄️❄️❄️❄️ ";
+}

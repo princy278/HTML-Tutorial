@@ -1,0 +1,20 @@
+a:hover{
+    color: brown;
+    font-size: 80px;
+    font-style: italic;
+}
+a:active{
+    color: greenyellow;
+}
+a:visited{
+    color: blue;
+}
+q:lang(ad){
+    quotes:"***" "***";
+}
+input:focus{
+    border: 5px dotted red;
+    width: 200px;
+    padding: 10px;
+    box-shadow:15px 15px 15px yellowgreen  ;
+}
